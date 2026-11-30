@@ -1,25 +1,15 @@
-# Hi, I'm Seamus 👨‍💻
-3rd-year Computer Science student at TU Dublin, focused on backend software engineering.
+<p align="center">
+  <img src="fastfetch.svg" width="800" alt="Seamus Darcy: backend developer, 3rd year Computer Science at TU Dublin, co-founder of PitchBooker. Java, Kotlin, Python, C, C++, Spring Boot, PostgreSQL, MySQL, Docker, AWS. Projects: Distributed-Health-Monitor, event-ticketing-api, monte-carlo-blackjack. LeetCode: 197 solved (91 easy, 99 medium, 7 hard).">
+</p>
 
-- Backend developer: Java, Spring Boot, PostgreSQL
-- Co-founder & backend dev at PitchBooker - live GAA sports-tech SaaS with paying clubs
-- Building a REST API deployed on AWS with a CI/CD pipeline
-- Always looking to sharpen my skills and take on new challenges
+I'm a backend developer and co-founder of PitchBooker, a live GAA sports-tech SaaS with paying clubs and 2,000+ users.
 
-## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seamus-darcy)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=%23d16c06)](https://leetcode.com/SeamusDarcy)
+<p align="center">
+  <a href="https://github.com/SeamusDarcy/Distributed-Health-Monitor">Distributed-Health-Monitor</a> ·
+  <a href="https://github.com/SeamusDarcy/event-ticketing-api">event-ticketing-api</a> ·
+  <a href="https://github.com/SeamusDarcy/monte-carlo-blackjack">monte-carlo-blackjack</a>
+</p>
 
-## Tech Stack
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
+<p align="center">
+  <a href="https://linkedin.com/in/seamus-darcy">LinkedIn</a> · <a href="https://leetcode.com/SeamusDarcy">LeetCode</a>
+</p>
