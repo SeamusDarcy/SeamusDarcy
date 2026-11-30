@@ -5,7 +5,7 @@
 #   Info lines:  the `info` list
 #   Projects:    the `projects` list
 #   LeetCode:    the `solved` list (counts are on leetcode.com/SeamusDarcy)
-# If projects or LeetCode counts change, also update README.md (links and alt text).
+# If projects or LeetCode counts change, also update the alt text in README.md.
 
 import re
 from html import escape
@@ -110,7 +110,7 @@ y += 24
 rows.append(text(30, y, f'<tspan fill="#c9d1d9">{total} solved</tspan>'))
 x = 30
 for _, count, colour in solved:
-    width = 740 * count / total
+    width = 700 * count / total
     rows.append(f'<rect x="{x:.1f}" y="{y + 12}" width="{width:.1f}" height="10" fill="{colour}"/>')
     x += width
 y += 44
@@ -123,7 +123,7 @@ cursor = '<tspan fill="#c9d1d9">\u2588<animate attributeName="fill-opacity" valu
 y += 40
 rows.append(text(30, y, prompt() + cursor))
 height = y + 22
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="{height}" viewBox="0 0 800 {height}" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13">
-<rect width="800" height="{height}" rx="8" fill="#0d1117" stroke="#21262d"/>
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13">
+<rect width="760" height="{height}" rx="8" fill="#0d1117" stroke="#21262d"/>
 ''' + '\n'.join(rows) + '\n</svg>\n'
 Path(__file__).with_name('fastfetch.svg').write_text(svg)
