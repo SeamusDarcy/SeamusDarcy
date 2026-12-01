@@ -95,7 +95,7 @@ rows.append(text(30, y, prompt('ls ~/projects')))
 projects = [
     ('Distributed-Health-Monitor', 'Agents report health to a central collector (in progress)'),
     ('event-ticketing-api', 'REST API for venues and events, Spring Boot + PostgreSQL'),
-    ('monte-carlo-blackjack', 'Game AI using Monte Carlo simulation and expected value'),
+    ('Kickabout', 'Android app to book Dublin pitches and join open games'),
 ]
 for name, about in projects:
     y += 22
