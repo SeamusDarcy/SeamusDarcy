@@ -45,7 +45,7 @@
 <rect x="558" y="400" width="24" height="14" fill="#c0c8d4"/>
 <text x="30" y="454" xml:space="preserve"><tspan fill="#6f93c7">seamus@fedora</tspan> <tspan fill="#8b949e">~&gt;</tspan> <tspan fill="#c9d1d9">ls ~/projects</tspan></text>
 <text x="30" y="476" xml:space="preserve"><tspan fill="#6f93c7" font-weight="bold">Distributed-Health-Monitor/</tspan></text>
-<text x="270" y="476" xml:space="preserve"><tspan fill="#c9d1d9">Agents report health to a central collector (in progress)</tspan></text>
+<text x="270" y="476" xml:space="preserve"><tspan fill="#c9d1d9">Agents report health to a central collector</tspan></text>
 <text x="30" y="498" xml:space="preserve"><tspan fill="#6f93c7" font-weight="bold">event-ticketing-api/</tspan></text>
 <text x="270" y="498" xml:space="preserve"><tspan fill="#c9d1d9">REST API for venues and events, Spring Boot + PostgreSQL</tspan></text>
 <text x="30" y="520" xml:space="preserve"><tspan fill="#6f93c7" font-weight="bold">Kickabout/</tspan></text>
